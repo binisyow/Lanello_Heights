@@ -1,0 +1,10 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/inquiry.js": {
+      "maxDuration": 30
+    }
+  }
+}

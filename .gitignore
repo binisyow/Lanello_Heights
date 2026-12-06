@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.clasprc.json
+.clasp.json
+node_modules/
+.vercel/
+dist/
+.DS_Store
+Thumbs.db
